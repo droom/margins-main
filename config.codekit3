@@ -9,14 +9,6 @@
   ],
   "creatorBuild" : "34704",
   "files" : {
-    "\/dist\/about.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 0,
-      "oAP" : "\/dist\/about.html",
-      "oF" : 0
-    },
     "\/dist\/audio\/waves-01.mp3" : {
       "cB" : 0,
       "ft" : 8192,
@@ -114,14 +106,6 @@
       "oAP" : "\/dist\/brand\/favicon\/site.webmanifest",
       "oF" : 0
     },
-    "\/dist\/brand\/hero\/birds-2.mp4" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 0,
-      "oAP" : "\/dist\/brand\/hero\/birds-2.mp4",
-      "oF" : 0
-    },
     "\/dist\/brand\/hero\/birds.mp4" : {
       "cB" : 0,
       "ft" : 8192,
@@ -130,18 +114,13 @@
       "oAP" : "\/dist\/brand\/hero\/birds.mp4",
       "oF" : 0
     },
-    "\/dist\/brand\/hero\/birds.png" : {
-      "ft" : 32768,
-      "iS" : 184421,
+    "\/dist\/brand\/hero\/clouds.mp4" : {
+      "cB" : 0,
+      "ft" : 8192,
+      "hM" : 0,
       "oA" : 0,
-      "oAP" : "\/dist\/brand\/hero\/birds.png",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
+      "oAP" : "\/dist\/brand\/hero\/clouds.mp4",
+      "oF" : 0
     },
     "\/dist\/brand\/hero\/glow.png" : {
       "ft" : 32768,
@@ -192,58 +171,6 @@
       "plM" : 52780316221407,
       "prP" : 0
     },
-    "\/dist\/brand\/partners\/partner-01.png" : {
-      "ft" : 32768,
-      "iS" : 13774,
-      "oA" : 0,
-      "oAP" : "\/dist\/brand\/partners\/partner-01.png",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
-    "\/dist\/brand\/partners\/partner-02.png" : {
-      "ft" : 32768,
-      "iS" : 9650,
-      "oA" : 0,
-      "oAP" : "\/dist\/brand\/partners\/partner-02.png",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
-    "\/dist\/brand\/partners\/partner-03.png" : {
-      "ft" : 32768,
-      "iS" : 15129,
-      "oA" : 0,
-      "oAP" : "\/dist\/brand\/partners\/partner-03.png",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
-    "\/dist\/brand\/partners\/partner-04.png" : {
-      "ft" : 32768,
-      "iS" : 5335,
-      "oA" : 0,
-      "oAP" : "\/dist\/brand\/partners\/partner-04.png",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
     "\/dist\/brand\/partners\/partner-4ad.png" : {
       "ft" : 32768,
       "iS" : 5061,
@@ -257,50 +184,11 @@
       "q" : 90,
       "rq" : 75
     },
-    "\/dist\/brand\/partners\/partner-05.png" : {
-      "ft" : 32768,
-      "iS" : 74597,
-      "oA" : 0,
-      "oAP" : "\/dist\/brand\/partners\/partner-05.png",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
-    "\/dist\/brand\/partners\/partner-06.png" : {
-      "ft" : 32768,
-      "iS" : 6185,
-      "oA" : 0,
-      "oAP" : "\/dist\/brand\/partners\/partner-06.png",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
-    "\/dist\/brand\/partners\/partner-07.png" : {
+    "\/dist\/brand\/partners\/partner-bc.png" : {
       "ft" : 32768,
       "iS" : 13709,
       "oA" : 0,
-      "oAP" : "\/dist\/brand\/partners\/partner-07.png",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
-    "\/dist\/brand\/partners\/partner-09.png" : {
-      "ft" : 32768,
-      "iS" : 17383,
-      "oA" : 0,
-      "oAP" : "\/dist\/brand\/partners\/partner-09.png",
+      "oAP" : "\/dist\/brand\/partners\/partner-bc.png",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -314,6 +202,84 @@
       "iS" : 53073,
       "oA" : 0,
       "oAP" : "\/dist\/brand\/partners\/partner-great-state.png",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "oT" : 1,
+      "ou" : "lpckwebp-none",
+      "q" : 90,
+      "rq" : 75
+    },
+    "\/dist\/brand\/partners\/partner-heritage-fund.png" : {
+      "ft" : 32768,
+      "iS" : 9650,
+      "oA" : 0,
+      "oAP" : "\/dist\/brand\/partners\/partner-heritage-fund.png",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "oT" : 1,
+      "ou" : "lpckwebp-none",
+      "q" : 90,
+      "rq" : 75
+    },
+    "\/dist\/brand\/partners\/partner-newcastle-uni.png" : {
+      "ft" : 32768,
+      "iS" : 74597,
+      "oA" : 0,
+      "oAP" : "\/dist\/brand\/partners\/partner-newcastle-uni.png",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "oT" : 1,
+      "ou" : "lpckwebp-none",
+      "q" : 90,
+      "rq" : 75
+    },
+    "\/dist\/brand\/partners\/partner-rcn.png" : {
+      "ft" : 32768,
+      "iS" : 15129,
+      "oA" : 0,
+      "oAP" : "\/dist\/brand\/partners\/partner-rcn.png",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "oT" : 1,
+      "ou" : "lpckwebp-none",
+      "q" : 90,
+      "rq" : 75
+    },
+    "\/dist\/brand\/partners\/partner-rt.png" : {
+      "ft" : 32768,
+      "iS" : 13774,
+      "oA" : 0,
+      "oAP" : "\/dist\/brand\/partners\/partner-rt.png",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "oT" : 1,
+      "ou" : "lpckwebp-none",
+      "q" : 90,
+      "rq" : 75
+    },
+    "\/dist\/brand\/partners\/partner-thelondonarchives.png" : {
+      "ft" : 32768,
+      "iS" : 6185,
+      "oA" : 0,
+      "oAP" : "\/dist\/brand\/partners\/partner-thelondonarchives.png",
+      "oF" : 0,
+      "oIPL" : 0,
+      "opt" : 0,
+      "oT" : 1,
+      "ou" : "lpckwebp-none",
+      "q" : 90,
+      "rq" : 75
+    },
+    "\/dist\/brand\/partners\/partner-ucl.png" : {
+      "ft" : 32768,
+      "iS" : 5335,
+      "oA" : 0,
+      "oAP" : "\/dist\/brand\/partners\/partner-ucl.png",
       "oF" : 0,
       "oIPL" : 0,
       "opt" : 0,
@@ -419,265 +385,12 @@
       "oAP" : "\/dist\/fonts\/HeldaneText-RegularItalic.woff2",
       "oF" : 0
     },
-    "\/dist\/frendsbury.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 0,
-      "oAP" : "\/dist\/frendsbury.html",
-      "oF" : 0
-    },
-    "\/dist\/gradient.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 0,
-      "oAP" : "\/dist\/gradient.html",
-      "oF" : 0
-    },
-    "\/dist\/hivstory.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 0,
-      "oAP" : "\/dist\/hivstory.html",
-      "oF" : 0
-    },
-    "\/dist\/img\/bigchange.png" : {
-      "ft" : 32768,
-      "iS" : 199245,
-      "oA" : 0,
-      "oAP" : "\/dist\/img\/bigchange.png",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
-    "\/dist\/img\/frendsbury-01.png" : {
-      "ft" : 32768,
-      "iS" : 3360701,
-      "oA" : 0,
-      "oAP" : "\/dist\/img\/frendsbury-01.png",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
-    "\/dist\/img\/frendsbury-02.png" : {
-      "ft" : 32768,
-      "iS" : 2535888,
-      "oA" : 1,
-      "oAP" : "\/dist\/img\/frendsbury-02.png",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
-    "\/dist\/img\/frendsbury-04.png" : {
-      "ft" : 32768,
-      "iS" : 383265,
-      "oA" : 0,
-      "oAP" : "\/dist\/img\/frendsbury-04.png",
-      "oF" : 0,
-      "oIPL" : 1,
-      "opt" : 1,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
-    "\/dist\/img\/hivstory-01.png" : {
-      "ft" : 32768,
-      "iS" : 3888647,
-      "oA" : 0,
-      "oAP" : "\/dist\/img\/hivstory-01.png",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
-    "\/dist\/img\/hivstory-02.png" : {
-      "ft" : 32768,
-      "iS" : 383568,
-      "oA" : 0,
-      "oAP" : "\/dist\/img\/hivstory-02.png",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
-    "\/dist\/img\/hivstory-03.png" : {
-      "ft" : 32768,
-      "iS" : 1519449,
-      "oA" : 0,
-      "oAP" : "\/dist\/img\/hivstory-03.png",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
-    "\/dist\/img\/hivstory-04.png" : {
-      "ft" : 32768,
-      "iS" : 43646,
-      "oA" : 0,
-      "oAP" : "\/dist\/img\/hivstory-04.png",
-      "oF" : 0,
-      "oIPL" : 1,
-      "opt" : 1,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
-    "\/dist\/img\/liveyourworth.png" : {
-      "ft" : 32768,
-      "iS" : 185668,
-      "oA" : 0,
-      "oAP" : "\/dist\/img\/liveyourworth.png",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
-    "\/dist\/img\/logo.png" : {
-      "ft" : 32768,
-      "iS" : 787764,
-      "oA" : 0,
-      "oAP" : "\/dist\/img\/logo.png",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
-    "\/dist\/img\/mod.png" : {
-      "ft" : 32768,
-      "iS" : 670165,
-      "oA" : 0,
-      "oAP" : "\/dist\/img\/mod.png",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
-    "\/dist\/img\/snck-01.png" : {
-      "ft" : 32768,
-      "iS" : 1253178,
-      "oA" : 0,
-      "oAP" : "\/dist\/img\/snck-01.png",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
-    "\/dist\/img\/snck-02.png" : {
-      "ft" : 32768,
-      "iS" : 1281960,
-      "oA" : 0,
-      "oAP" : "\/dist\/img\/snck-02.png",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
-    "\/dist\/img\/snck-03.png" : {
-      "ft" : 32768,
-      "iS" : 332518,
-      "oA" : 0,
-      "oAP" : "\/dist\/img\/snck-03.png",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
-    "\/dist\/img\/snck-04.png" : {
-      "ft" : 32768,
-      "iS" : 58982,
-      "oA" : 0,
-      "oAP" : "\/dist\/img\/snck-04.png",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
-    "\/dist\/img\/snck-06.png" : {
-      "ft" : 32768,
-      "iS" : 787833,
-      "oA" : 0,
-      "oAP" : "\/dist\/img\/snck-06.png",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
-    "\/dist\/img\/snck-07.png" : {
-      "ft" : 32768,
-      "iS" : 89650,
-      "oA" : 0,
-      "oAP" : "\/dist\/img\/snck-07.png",
-      "oF" : 0,
-      "oIPL" : 0,
-      "opt" : 0,
-      "oT" : 1,
-      "ou" : "lpckwebp-none",
-      "q" : 90,
-      "rq" : 75
-    },
     "\/dist\/index.html" : {
       "cB" : 0,
       "ft" : 8192,
       "hM" : 0,
       "oA" : 0,
       "oAP" : "\/dist\/index.html",
-      "oF" : 0
-    },
-    "\/dist\/intro.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 0,
-      "oAP" : "\/dist\/intro.html",
       "oF" : 0
     },
     "\/dist\/js\/fade-scroll-01-min.js" : {
@@ -789,22 +502,6 @@
       "oF" : 0,
       "sC" : 3,
       "tS" : 0
-    },
-    "\/dist\/product.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 0,
-      "oAP" : "\/dist\/product.html",
-      "oF" : 0
-    },
-    "\/dist\/snck.html" : {
-      "cB" : 0,
-      "ft" : 8192,
-      "hM" : 0,
-      "oA" : 0,
-      "oAP" : "\/dist\/snck.html",
-      "oF" : 0
     },
     "\/src\/index.kit" : {
       "cB" : 0,
@@ -923,14 +620,6 @@
       "oF" : 0,
       "oS" : 0,
       "pg" : 0
-    },
-    "\/src\/snck.kit" : {
-      "cB" : 0,
-      "ft" : 2048,
-      "hM" : 0,
-      "oA" : 0,
-      "oAP" : "\/dist\/snck.html",
-      "oF" : 2
     }
   },
   "hooks" : [
